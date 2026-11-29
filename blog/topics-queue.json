@@ -973,7 +973,9 @@
       "slug": "razer-gold-kodu-nereden-satin-alinir",
       "title": "Razer Gold Kodu Nereden Satın Alınır?",
       "service": "razer-gold",
-      "published": false
+      "published": true,
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T05:11:34Z"
     },
     {
       "slug": "steam-kodu-ile-razer-gold-kodu-farki",
