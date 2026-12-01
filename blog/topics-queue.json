@@ -981,7 +981,9 @@
       "slug": "steam-kodu-ile-razer-gold-kodu-farki",
       "title": "Steam Kodu ile Razer Gold Kodu Aynı mı, Farkı Ne?",
       "service": "razer-gold",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T20:11:21Z"
     },
     {
       "slug": "razer-gold-kodunu-hediye-aldim-nasil-bozdururum",
