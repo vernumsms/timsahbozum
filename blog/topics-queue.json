@@ -989,7 +989,9 @@
       "slug": "razer-gold-kodunu-hediye-aldim-nasil-bozdururum",
       "title": "Razer Gold Kodunu Arkadaşımdan Hediye Aldım, Nasıl Bozdururum?",
       "service": "razer-gold",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-03",
+      "published_at": "2026-12-03T20:15:09Z"
     },
     {
       "slug": "razer-gold-bozdururken-en-sik-sorulan-sorular",
