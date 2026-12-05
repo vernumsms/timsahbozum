@@ -997,7 +997,9 @@
       "slug": "razer-gold-bozdururken-en-sik-sorulan-sorular",
       "title": "Razer Gold Kodu Bozdururken En Sık Sorulan Sorular",
       "service": "razer-gold",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T08:14:23Z"
     },
     {
       "slug": "razer-gold-bozdurma-islemi-neden-reddedilir",
