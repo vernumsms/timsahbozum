@@ -1013,7 +1013,9 @@
       "slug": "razer-gold-kodunun-degerini-nasil-ogrenirim",
       "title": "Razer Gold Kodunun Değerini Nasıl Öğrenirim?",
       "service": "razer-gold",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T20:11:02Z"
     },
     {
       "slug": "itunes-kodu-bolgeye-ozel-mi",
