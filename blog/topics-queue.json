@@ -1021,7 +1021,9 @@
       "slug": "itunes-kodu-bolgeye-ozel-mi",
       "title": "iTunes Kodu Bölgeye Özel mi? Dikkat Edilmesi Gerekenler",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T20:10:56Z"
     },
     {
       "slug": "kullanilmayan-itunes-bakiyesini-nakde-cevirme",
