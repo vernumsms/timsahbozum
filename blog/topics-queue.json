@@ -1029,7 +1029,9 @@
       "slug": "kullanilmayan-itunes-bakiyesini-nakde-cevirme",
       "title": "Kullanılmayan iTunes Bakiyesini Nakde Çevirmenin Yolu",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-13",
+      "published_at": "2026-12-13T20:14:19Z"
     },
     {
       "slug": "itunes-kodu-bozdurmadan-once-kontrol-listesi",
