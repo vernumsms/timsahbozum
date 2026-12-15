@@ -1037,7 +1037,9 @@
       "slug": "itunes-kodu-bozdurmadan-once-kontrol-listesi",
       "title": "iTunes Kodu Bozdurmadan Önce Kontrol Listesi",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T08:14:11Z"
     },
     {
       "slug": "itunes-bakiyesi-ile-apple-music-app-store-harcamalari",
