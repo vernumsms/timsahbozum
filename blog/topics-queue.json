@@ -1045,7 +1045,9 @@
       "slug": "itunes-bakiyesi-ile-apple-music-app-store-harcamalari",
       "title": "iTunes Bakiyesi ile Apple Music ve App Store Harcamaları",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T05:04:41Z"
     },
     {
       "slug": "itunes-kodu-kullanilmissa-ne-olur",
