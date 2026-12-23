@@ -1069,7 +1069,9 @@
       "slug": "itunes-kodu-turk-lirasi-mi-dolar-mi-olur",
       "title": "iTunes Kodu Türk Lirası mı Dolar mı Olur?",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T20:00:54Z"
     },
     {
       "slug": "itunes-hediye-karti-nereden-satin-alinir",
