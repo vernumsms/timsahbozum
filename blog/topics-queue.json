@@ -1077,7 +1077,9 @@
       "slug": "itunes-hediye-karti-nereden-satin-alinir",
       "title": "iTunes Hediye Kartı Nereden Satın Alınır?",
       "service": "itunes",
-      "published": false
+      "published": true,
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-25T17:03:54Z"
     },
     {
       "slug": "itunes-kodu-apple-idye-yuklemeden-bozdurulur-mu",
